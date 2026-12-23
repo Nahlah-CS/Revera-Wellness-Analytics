@@ -2,27 +2,28 @@
 
 ## Project Overview
 
-Revera is an end-to-end wellness data analytics project that explores relationships between lifestyle habits, physical activity, sleep, mood, stress, workouts, and nutrition.
+Revera is an end-to-end wellness data analytics project that explores patterns across lifestyle habits, physical activity, sleep, mood, stress, workouts, and nutrition.
 
 The project follows a complete data analytics workflow, from synthetic data generation using Python and relational database management with MySQL to SQL analysis, data modeling, and interactive dashboard development using Power BI.
 
 ## Tools & Technologies
 
-- Python
-- SQL
-- MySQL
-- Power BI
-- DAX
+- **Python:** Synthetic Data Generation
+- **SQL:** Data Analysis and Querying
+- **MySQL:** Relational Database Management
+- **Power BI:** Data Modeling and Visualization
+- **DAX:** Measures and KPIs
+- **Figma:** Dashboard UI Design
 
 ## Dataset Overview
 
-The project consists of nine relational tables and includes:
+The project uses synthetic wellness data and consists of nine relational tables, including:
 
-- **50 Users**
-- **4,500 Daily Progress Records**
-- **2,197 Workout Records**
-- **3,154 Meal Log Records**
-- **9 Relational Tables**
+- **50** Users
+- **4,500** Daily Progress Records
+- **2,197** Workout Records
+- **3,154** Meal Log Records
+- **9** Relational Tables
 
 ### Database Tables
 
@@ -61,7 +62,7 @@ Generated synthetic wellness datasets using Python to simulate user activity and
 The Power BI dashboard consists of four analytical pages:
 
 ### 1. Overview
-Provides a high-level summary of the dataset through key performance indicators and visualizations covering user activity, meal calories, workout distribution, and mood patterns.
+Provides a high-level summary through key performance indicators and visualizations covering user activity, meal calories, workout distribution, and mood patterns.
 
 ### 2. Progress
 Explores daily wellness patterns, including physical activity, sleep duration, stress levels, and dietary intake.
@@ -88,23 +89,13 @@ Explores meal selections, meal types, calorie intake, and nutritional patterns.
 Revera-Wellness-Analytics/
 │
 ├── README.md
-│
-├── python/
-│   └── data_generation.ipynb
-│
-├── sql/
-│   ├── Revera_Database_Relationships.sql
-│   └── Revera_SQL_Analysis.sql
-│
-├── power_bi/
-│   ├── Revera_Dashboard.pbix
-│       ├── Overview.png
-│       ├── Progress.png
-│       ├── Workouts.png
-│       └── Meals.png
-│
-└── documentation/
-    └── data_dictionary.md
+├── Revera_Dashboard.pbix
+├── Revera_Database_Relationships.sql
+├── Revera_SQL_Analysis.sql
+├── Overview.png
+├── Progress.png
+├── Workouts.png
+└── Meals.png
 ```
 
 ## Dashboard Preview
@@ -121,13 +112,12 @@ Revera-Wellness-Analytics/
 ### Meals
 ![Meals Dashboard](Meals.png)
 
-
 ## Disclaimer
 
 This project uses synthetic data generated for educational and portfolio purposes. It does not contain real personal or medical records. The analysis is intended for exploratory purposes and does not establish clinical or causal relationships.
 
 ## Author
 
-Nahlah Mohammed
+**Nahlah Mohammed**
 
-**Areas of Focus:** Python | SQL | MySQL | Data Modeling | DAX | Power BI | Data Visualization
+Areas of Focus: Python | SQL | MySQL | Data Modeling | DAX | Power BI | Data Visualization
