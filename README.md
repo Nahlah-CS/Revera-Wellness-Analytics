@@ -1,2 +1,123 @@
-# Revera-Wellness-Analytics
-End-to-end wellness data analytics project using Python, SQL, MySQL, and Power BI.
+# Revera | End-to-End Wellness Data Analytics
+
+## Project Overview
+
+Revera is an end-to-end wellness data analytics project that explores relationships between lifestyle habits, physical activity, sleep, mood, stress, workouts, and nutrition.
+
+The project follows a complete data analytics workflow, from synthetic data generation using Python and relational database management with MySQL to SQL analysis, data modeling, and interactive dashboard development using Power BI.
+
+## Tools & Technologies
+
+- Python
+- SQL
+- MySQL
+- Power BI
+- DAX
+- Figma
+
+## Dataset Overview
+
+The project consists of nine relational tables and includes:
+
+- **50 Users**
+- **4,500 Daily Progress Records**
+- **2,197 Workout Records**
+- **3,154 Meal Log Records**
+- **9 Relational Tables**
+
+### Database Tables
+
+1. Users
+2. Daily_Progress
+3. Mood
+4. Workouts
+5. Meals
+6. Meal_Ingredients
+7. Meal_Recipe
+8. User_Meals
+9. Meal_Logs
+
+## Project Workflow
+
+### 1. Data Generation — Python
+
+Generated synthetic wellness datasets using Python to simulate user activity and lifestyle information, including daily progress, mood, sleep, stress, workouts, and nutrition.
+
+### 2. Database Design & SQL Analysis — MySQL
+
+- Organized the generated datasets into a relational MySQL database named `revera_db`.
+- Established foreign key relationships between database tables.
+- Performed exploratory data analysis using SQL queries, JOINs, aggregate functions, subqueries, CASE statements, and CTEs.
+- Analyzed patterns across mood, physical activity, sleep, stress, workouts, and nutrition.
+
+### 3. Data Modeling & Visualization — Power BI
+
+- Connected the relational database data to Power BI.
+- Developed a data model with a dedicated Date Table and configured table relationships.
+- Created DAX measures to calculate key performance indicators.
+- Designed and developed a four-page interactive dashboard.
+
+## Dashboard Overview
+
+The Power BI dashboard consists of four analytical pages:
+
+### 1. Overview
+Provides a high-level summary of the dataset through key performance indicators and visualizations covering user activity, meal calories, workout distribution, and mood patterns.
+
+### 2. Progress
+Explores daily wellness patterns, including physical activity, sleep duration, stress levels, and dietary intake.
+
+### 3. Workouts
+Analyzes workout activity, workout types, duration, calories burned, and workout preferences across different mood categories.
+
+### 4. Meals
+Explores meal selections, meal types, calorie intake, and nutritional patterns.
+
+## Key Analytical Questions
+
+- How does physical activity vary across different mood categories?
+- What is the relationship between sleep duration and physical activity?
+- How do sleep patterns differ across stress levels?
+- Which workout types are associated with different mood categories?
+- What are the most frequently selected meal types and meals?
+- How do nutritional intake patterns vary with sleep duration?
+- How do daily and monthly activity patterns change over time?
+
+## Repository Structure
+
+```text
+Revera-Wellness-Analytics/
+│
+├── README.md
+│
+├── python/
+│   └── data_generation.ipynb
+│
+├── sql/
+│   ├── Revera_Database_Relationships.sql
+│   └── Revera_SQL_Analysis.sql
+│
+├── power_bi/
+│   ├── Revera_Dashboard.pbix
+│   └── screenshots/
+│       ├── overview.png
+│       ├── progress.png
+│       ├── workouts.png
+│       └── meals.png
+│
+└── documentation/
+    └── data_dictionary.md
+```
+
+## Dashboard Preview
+
+Dashboard screenshots will be added here.
+
+## Disclaimer
+
+This project uses synthetic data generated for educational and portfolio purposes. It does not contain real personal or medical records. The analysis is intended for exploratory purposes and does not establish clinical or causal relationships.
+
+## Author
+
+Nahlah Mohammed
+**Areas of Focus:** Python | SQL | MySQL | Data Modeling | DAX | Power BI | Data Visualization
