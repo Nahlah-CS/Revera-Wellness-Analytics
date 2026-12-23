@@ -13,7 +13,6 @@ The project follows a complete data analytics workflow, from synthetic data gene
 - MySQL
 - Power BI
 - DAX
-- Figma
 
 ## Dataset Overview
 
@@ -100,10 +99,10 @@ Revera-Wellness-Analytics/
 ├── power_bi/
 │   ├── Revera_Dashboard.pbix
 │   └── screenshots/
-│       ├── overview.png
-│       ├── progress.png
-│       ├── workouts.png
-│       └── meals.png
+│       ├── Overview.png
+│       ├── Progress.png
+│       ├── Workouts.png
+│       └── Meals.png
 │
 └── documentation/
     └── data_dictionary.md
