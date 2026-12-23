@@ -100,16 +100,16 @@ Revera-Wellness-Analytics/
 
 ## Dashboard Preview
 
-### Overview
+### **Overview**
 ![Overview Dashboard](Overview.png)
 
-### Progress
+### **Progress**
 ![Progress Dashboard](Progress.png)
 
-### Workouts
+### **Workouts**
 ![Workouts Dashboard](Workouts.png)
 
-### Meals
+### **Meals**
 ![Meals Dashboard](Meals.png)
 
 ## Disclaimer
