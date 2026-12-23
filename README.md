@@ -120,4 +120,5 @@ This project uses synthetic data generated for educational and portfolio purpose
 ## Author
 
 Nahlah Mohammed
+
 **Areas of Focus:** Python | SQL | MySQL | Data Modeling | DAX | Power BI | Data Visualization
