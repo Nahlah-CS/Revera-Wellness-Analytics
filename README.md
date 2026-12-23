@@ -98,7 +98,6 @@ Revera-Wellness-Analytics/
 │
 ├── power_bi/
 │   ├── Revera_Dashboard.pbix
-│   └── screenshots/
 │       ├── Overview.png
 │       ├── Progress.png
 │       ├── Workouts.png
