@@ -110,8 +110,17 @@ Revera-Wellness-Analytics/
 
 ## Dashboard Preview
 
-Dashboard screenshots will be added here.
+### Overview
+![Overview Dashboard](overview.png)
 
+### Progress
+![Progress Dashboard](progress.png)
+
+### Workouts
+![Workouts Dashboard](workouts.png)
+
+### Meals
+![Meals Dashboard](meals.png)
 ## Disclaimer
 
 This project uses synthetic data generated for educational and portfolio purposes. It does not contain real personal or medical records. The analysis is intended for exploratory purposes and does not establish clinical or causal relationships.
